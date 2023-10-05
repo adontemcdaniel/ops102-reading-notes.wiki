@@ -1,4 +1,11 @@
 1. Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? How many CPU cores does a computer need?
+    * After reading the article, although they both have their benefits, having more speed in the CPU is better than having more cores in general. The only reason you should add more cores is if you're building a very high performance gaming computer. You should stick to having 6 cores in your CPU. 
 1. What details are you looking for when finding a motherboard which fits your processor?
+    * The details that you should look for when finding a motherboard that your processer are onboard Wifi, Bluetooth, multiple ram slots & high ram capacity and support for graphics cards. 
 1. What are the tradeoffs you’d evaluate while selecting a storage device?
-1. Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with?
+    * The tradeoffs that I'd evaluate when selecting a storage device are to figure out what exactly I want to do with either a HDD or SSD. Also, although an HDD has its purpose, I would most likely go with and SSD because they're a more modern way of storing data, their ability to be much faster even though they can be pricey but they're worth the money.
+1. Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with? 
+    * For me, I am involved in the music industry from a production-creative standpoint so I'd explain to them to first do their research, it will get spendy buying the parts but they should definitely have a set budget for all the key parts and to go for the parts that are high performance; adding they would need to purchase or build a much more powerful computer because of the programs that will be used and their added features.
+
+THINGS I WANT TO KNOW MORE ABOUT
+   * I want to know if there will ever be or are is there production currently in the works to build high performance computers that will be the size of an SSD, already put together, so that the consumer doesn't have such a big machine.

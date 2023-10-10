@@ -16,3 +16,5 @@
     * The WRT54GL doesn't need to be modified because it only affects the 5GHz Band
 1. Does the WRT54GL model still get updates from Linksys?
     * The WRT54GL still gets occasional updates from Linksys
+
+THINGS I WANT TO KNOW MORE ABOUT: N/A

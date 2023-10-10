@@ -1,5 +1,5 @@
 1. What makes the Linksys WRT54GL famous?
-    * The Linksys WR54GL router is famous for its design, and its ability to be modify to modern standards
+    * The Linksys WR54GL router is famous for its design, durability and its ability to be modified to modern standards
 1. Given it’s age, why do people continue to buy the Linksys WRT54GL?
     * People continue to buy the Linksys WR54GL because of the products reliability, name recognition and its support of open source firmware
 1. What does the “WRT54GL” stand for in the name?

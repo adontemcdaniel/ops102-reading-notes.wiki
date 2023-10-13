@@ -7,4 +7,6 @@
 1. What is Windows Power Shell?
     * Powershell is a task automation and configuration tool developed by Microsoft to help reduce the users workload
 1. What is Windows Terminal?
-    * Windows terminal is a terminal application from Microsoft. Its purpose is to allow users quick access to tools such as command prompt and powershell It only works with Windows 10 and Windows 11.  
+    * Windows terminal is a terminal application from Microsoft. Its purpose is to allow users quick access to tools such as command prompt and powershell It only works with Windows 10 and Windows 11.
+
+THINGS I WANT TO KNOW MORE ABOUT: N/A
